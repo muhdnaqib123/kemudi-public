@@ -1,28 +1,85 @@
 # Kemudi
 
-Android Auto on a CarbitLink head unit, over a USB cable. The phone runs Android Auto and Kemudi sends the picture to the car screen.
+**Android Auto pada skrin CarbitLink, guna kabel USB.** Tak perlu dongle. Android Auto berjalan pada phone, dan Kemudi hantar paparannya ke skrin kereta.
 
-Tried on a Proton Saga MC2. Other head units are untested.
+## Ciri-ciri
 
-## Needs
+- Android Auto penuh pada skrin kereta, dengan sentuhan
+- Lagu diperlahankan masa Maps bercakap, lepas tu naik semula
+- Mikrofon untuk Google Assistant
+- Pilihan kualiti video: Auto, Sharp atau Smooth
+- Mod malam untuk peta (7 malam hingga 7 pagi, ditentukan semasa kabel dicucuk)
+- Laporan ralat terus dari app
 
-- Android 10 or newer, with Android Auto installed
-- Android Auto developer mode, with **Start head unit server** turned on
-- The car's Bluetooth paired, for sound
+## Keperluan
 
-## Build
+| Perkara | Butiran |
+|---|---|
+| Phone | Android 10 atau lebih baru |
+| App | [Android Auto](https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead) |
+| Kereta | Head unit CarbitLink |
+| Kabel | Kabel USB **data** (bukan cas sahaja) |
 
-With the Android SDK installed:
+Pernah dijalankan pada **Proton Saga MC2**. Kereta lain, termasuk Perodua Smart Link, belum diuji.
+
+## Cara pasang (sekali sahaja)
+
+Tab **Setup** dalam app tunjuk langkah yang sama.
+
+**1. Hidupkan developer mode Android Auto**
+- Buka Android Auto, pergi ke Settings.
+- Scroll ke bawah sekali, tekan **Version** 10 kali, kemudian **OK**.
+
+**2. Start head unit server**
+- Dalam Android Auto, tekan tiga titik di atas kanan.
+- Tekan **Start head unit server**. Biarkan notifikasinya.
+- **Ulang langkah ini setiap kali phone restart.**
+
+**3. Pair Bluetooth kereta**
+- Untuk bunyi lagu dan panggilan. Tanpanya, bunyi keluar dari speaker phone.
+
+**4. Benarkan mikrofon**
+- Tekan **Allow** bila diminta.
+
+**5. Cucuk kabel**
+- Bila phone tanya app mana nak dibuka, pilih **Kemudi**.
+- Peta Android Auto akan keluar pada skrin kereta dalam beberapa saat.
+
+## Masalah biasa
+
+| Masalah | Cuba |
+|---|---|
+| App lain yang terbuka bila cucuk kabel | App info app tersebut > **Open by default** > clear, kemudian cucuk semula |
+| "Android Auto is off" | Start head unit server, kemudian cabut dan cucuk semula kabel |
+| "Android Auto is stuck" | Force stop Android Auto, buka semula, start server, cucuk semula |
+| Tiada bunyi di speaker kereta | Sambung Bluetooth kereta |
+| Bateri menyusut walaupun dicucuk | Tutup skrin phone. Port USB kereta selalunya bagi kuasa rendah |
+
+Masalah lain: dalam app, pergi ke **Help > Send report**.
+
+## Build sendiri
+
+Perlu Android SDK.
 
 ```
 cd app
 ./gradlew testDebugUnitTest assembleDebug
 ```
 
-The APK is written to `app/app/build/outputs/apk/debug/`.
+APK terhasil di `app/app/build/outputs/apk/debug/`.
 
-## Notes
+## Hubungi
 
-- `assets/aa/` holds the Android Auto head unit certificate and key published by the aasdk project. They do not belong to Kemudi, and Google can block them at any time.
-- Kemudi is not made or endorsed by Google, Carbit or any car maker.
-- No licence has been chosen yet, so all rights are reserved.
+Dibangunkan oleh **Muhd Naqib**.
+
+- Threads: [@naqibstagram](https://www.threads.com/@naqibstagram)
+- Telegram: [@Muhdnaqib_aibot](https://t.me/Muhdnaqib_aibot)
+
+Suka app ni? Sokong melalui **Settings > Support development** (DuitNow QR).
+
+## Nota
+
+- `assets/aa/` mengandungi sijil dan key head unit Android Auto yang diterbitkan oleh projek aasdk. Ia bukan milik Kemudi, dan Google boleh menyekatnya bila-bila masa.
+- Kemudi bukan produk Google, Carbit atau mana-mana pengeluar kereta, dan tidak disahkan oleh mereka.
+- Lesen belum dipilih, jadi semua hak terpelihara.
+- Jangan ubah tetapan app semasa memandu.
