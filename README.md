@@ -77,6 +77,14 @@ Dibangunkan oleh **Muhd Naqib**.
 
 Suka app ni? Sokong melalui **Settings > Support development** (DuitNow QR).
 
+## Fork dan kredit
+
+Boleh fork dan ubah suai, **asalkan letak kredit kepada Muhd Naqib** dan link ke repo asal: https://github.com/muhdnaqib123/kemudi-public
+
+Contoh: `Berdasarkan Kemudi oleh Muhd Naqib (https://github.com/muhdnaqib123/kemudi-public)`
+
+Kebenaran ni untuk code Kemudi sahaja. Sijil, font dan ikon pihak ketiga ikut terma pemilik asal masing-masing.
+
 ## Nota
 
 - `assets/aa/` mengandungi sijil dan key head unit Android Auto yang diterbitkan oleh projek aasdk. Ia bukan milik Kemudi, dan Google boleh menyekatnya bila-bila masa.
