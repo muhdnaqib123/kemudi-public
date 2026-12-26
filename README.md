@@ -81,5 +81,4 @@ Suka app ni? Sokong melalui **Settings > Support development** (DuitNow QR).
 
 - `assets/aa/` mengandungi sijil dan key head unit Android Auto yang diterbitkan oleh projek aasdk. Ia bukan milik Kemudi, dan Google boleh menyekatnya bila-bila masa.
 - Kemudi bukan produk Google, Carbit atau mana-mana pengeluar kereta, dan tidak disahkan oleh mereka.
-- Lesen belum dipilih, jadi semua hak terpelihara.
 - Jangan ubah tetapan app semasa memandu.
