@@ -2,6 +2,12 @@
 
 **Android Auto pada skrin CarbitLink, guna kabel USB.** Tak perlu dongle. Android Auto berjalan pada phone, dan Kemudi hantar paparannya ke skrin kereta.
 
+## Download
+
+**[Download APK Kemudi](https://github.com/muhdnaqib123/kemudi-public/releases)**
+
+Pilih versi paling atas, kemudian tekan fail `.apk` di bawah **Assets**. Kalau belum ada apa-apa di situ, APK belum diterbitkan.
+
 ## Ciri-ciri
 
 - Android Auto penuh pada skrin kereta, dengan sentuhan
