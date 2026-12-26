@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kemudi v5 palette: white and one blue. Red only for problems. -->
+<resources>
+    <color name="page">#FFFFFF</color>
+    <color name="card">#FFFFFF</color>
+    <color name="soft">#F2F5FB</color>
+    <color name="line">#E9EDF3</color>
+    <color name="text">#0B1220</color>
+    <color name="muted">#5B6576</color>
+    <color name="faint">#A3ACBA</color>
+    <color name="accent">#1D4ED8</color>
+    <color name="ring">#C9D6F7</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="ok">#1D4ED8</color>
+    <color name="bad">#C0291C</color>
+    <color name="bad_soft">#FDF0EE</color>
+    <color name="bad_text">#7A271A</color>
+    <color name="icon_bg">#FFFFFF</color>
+</resources>

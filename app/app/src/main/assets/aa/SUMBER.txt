@@ -1,0 +1,4 @@
+hu.crt / hu.key: sijil head unit Android Auto yang diterbitkan secara awam dalam projek aasdk
+(cert/headunit.crt, cert/headunit.key; subjek O=JVC Kenwood, pengeluar O=Google Automotive Link).
+Ia bukan milik Kemudi. Ia dipakai oleh banyak penerima Android Auto sumber terbuka.
+Google boleh menyekat sijil ini bila-bila masa.

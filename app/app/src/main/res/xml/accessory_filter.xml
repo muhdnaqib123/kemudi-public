@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Head units that speak the CarbitLink phone-link protocol announce themselves with these. -->
+<resources>
+    <usb-accessory manufacturer="Carbit" model="CarbitDriverOversea" />
+    <usb-accessory manufacturer="Carbit" />
+</resources>

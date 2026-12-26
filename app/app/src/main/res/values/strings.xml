@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kemudi</string>
+    <string name="developer">Muhd Naqib</string>
+    <string name="threads_url">https://www.threads.com/@naqibstagram</string>
+    <string name="threads_handle">@naqibstagram</string>
+    <string name="telegram_url">https://t.me/Muhdnaqib_aibot</string>
+    <string name="telegram_handle">\@Muhdnaqib_aibot</string>
+</resources>
