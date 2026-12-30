@@ -4,9 +4,11 @@
 
 ## Download
 
-**[Download APK Kemudi](https://github.com/muhdnaqib123/kemudi-public/releases)**
+**[Download APK Kemudi 0.11.1](https://kemudi.muhdnaqib.my.id/muat/kemudi-0.11.1.apk)** (2 MB, Android 10 ke atas)
 
-Pilih versi paling atas, kemudian tekan fail `.apk` di bawah **Assets**. Kalau belum ada apa-apa di situ, APK belum diterbitkan.
+Tekan link, buka fail yang turun, kemudian benarkan pemasangan dari browser. Code dalam repo ini sudah 0.12.3, jadi pembaikan terbaru belum ada dalam APK ini.
+
+SHA-256: `1984dc96b7e60c3af0381ca5a039b2fe4cf93dacdea3cd829f88961b1a5730e9`
 
 ## Ciri-ciri
 
