@@ -11,7 +11,7 @@ Pilih versi paling atas, kemudian tekan fail `.apk` di bawah **Assets**. Kalau b
 ## Ciri-ciri
 
 - Android Auto penuh pada skrin kereta, dengan sentuhan
-- Lagu diperlahankan masa Maps bercakap, lepas tu naik semula
+- Lagu diperlahankan masa Maps bercakap, lepas tu naik semula ([masih ada bug](#bug-belum-selesai-bunyi-clash))
 - Mikrofon untuk Google Assistant
 - Pilihan kualiti video: Auto, Sharp atau Smooth
 - Mod malam untuk peta (7 malam hingga 7 pagi, ditentukan semasa kabel dicucuk)
@@ -62,6 +62,29 @@ Tab **Setup** dalam app tunjuk langkah yang sama.
 | Bateri menyusut walaupun dicucuk | Tutup skrin phone. Port USB kereta selalunya bagi kuasa rendah |
 
 Masalah lain: dalam app, pergi ke **Help > Send report**.
+
+## Bug belum selesai: bunyi clash
+
+**Bunyi masih clash bila lagu dan Maps berbunyi serentak.** Dah beberapa kali dibaiki, tapi masih belum selesai dalam 0.12.3.
+
+**Siapa ada idea, tolong bantu.** Buka [Issue](https://github.com/muhdnaqib123/kemudi-public/issues) atau hantar Pull Request. Idea tanpa code pun boleh.
+
+Yang dah dicuba:
+
+- Perlahankan lagu (ducking) masa Maps bercakap, termasuk senyapkan terus
+- Tak buang audio dalam queue bila lagu pause
+- Satu thread sahaja yang main, tulis dan stop setiap track
+- Kekalkan audio focus pada lagu lepas Maps habis bercakap
+
+Tempat nak mula, dalam `app/app/src/main/java/my/kemudi/aa/`:
+
+| Fail | Kerja |
+|---|---|
+| `AudioPump.kt` | Queue dan turutan main setiap stream |
+| `AudioFocus.kt` | Jawapan kepada permintaan audio focus Android Auto |
+| `AaSession.kt` | `AudioOut`: AudioTrack, ducking dan route ke Bluetooth |
+
+Kalau kau kena bug ni juga, bagitau model phone, versi Android, model kereta, dan bila ia berlaku.
 
 ## Build sendiri
 
