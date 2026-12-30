@@ -101,7 +101,8 @@ APK terhasil di `app/app/build/outputs/apk/debug/`.
 
 Dibangunkan oleh **Muhd Naqib**.
 
-- Portal: [muhdnaqib.my.id](https://muhdnaqib.my.id)
+- Portal: [portal.muhdnaqib.my.id](https://portal.muhdnaqib.my.id) (API AI)
+- Web: [muhdnaqib.my.id](https://muhdnaqib.my.id)
 - Threads: [@naqibstagram](https://www.threads.com/@naqibstagram)
 - Telegram: [@Muhdnaqib_aibot](https://t.me/Muhdnaqib_aibot)
 
